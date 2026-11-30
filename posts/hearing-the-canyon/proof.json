@@ -1,0 +1,9 @@
+{
+  "manifest": "74284369ea3b64d252cd0eea5e79adb37ea6e02e9dd17c1f36bcbe6e599f16c8",
+  "bitcoin": {
+    "height": 978221,
+    "hash": "000000000000000000019f788fe70535fd589a9eb97d3a9f869b52a21df71004",
+    "time": "2026-11-30T18:22:31.000Z"
+  },
+  "source": "Block time as reported by blockstream.info. Verify the proof itself at https://opentimestamps.org."
+}
