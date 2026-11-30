@@ -6,7 +6,7 @@ tags: [unreal, game audio, systems, ai assisted dev]
 image: card.jpg
 ---
 
-![A title sequence. A delta-wing ship with teal engines skims low through a tunnel of concrete arches and a sunlit canyon of pillars, throwing up spray. The words FLIGHT FEEDBACK THAT YOU FEEL appear. It cuts to the editor: the same ship seen from behind, flying past an orange column among debug markers, with me on a webcam in the corner. It ends on WITH RAYS & FIELDS as the ship flies out of a rock tunnel.](title.mp4)
+![A title sequence. A delta-wing ship with teal engines skims low through a tunnel of concrete arches and a sunlit canyon of pillars, throwing up spray. The words FLIGHT FEEDBACK THAT YOU FEEL appear. It cuts to the editor: the same ship seen from behind, flying past an orange column among debug markers, with me on a webcam in the corner. It ends on WITH RAYS & FIELDS as the ship flies out of a rock tunnel.](title.mp4 "title")
 
 *It's fun to weave though obstacles. The closer they are, the more fun it is. But you can't feel the wind blast on your face, so your systems have to sell it.*
 
